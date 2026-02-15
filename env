@@ -1,0 +1,9 @@
+# Jira Configuration
+# JIRA_URL = "jira url"  # Jira instance URL
+# JIRA_USER = "jira username"  # Jira email
+# JIRA_API_TOKEN = "your token"
+
+
+#Browser Stack Configuration
+# BROWSERSTACK_USERNAME="username"
+# BROWSERSTACK_ACCESS_KEY="access key"
